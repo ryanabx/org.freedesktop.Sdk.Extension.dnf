@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="runtime">
+  <id>org.freedesktop.Sdk.Extension.dnf</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>RPM Sdk extension</name>
+  <summary>Go compiler and tools</summary>
+  <url type="homepage">https://rpm.org/</url>
+  <releases>
+    <release version="4.20.1" date="2025-08-08">
+      <description></description>
+    </release>
+  </releases>
+</component>
